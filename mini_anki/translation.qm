@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="ru_RU">
+<context>
+    <name>MainWindow</name>
+    <message>
+        <source>MainWindow</source>
+        <translation>Главное окно</translation>
+    </message>
+    <message>
+        <source>Revision</source>
+        <translation>Повторение</translation>
+    </message>
+    <message>
+        <source>Cards</source>
+        <translation>Карточки</translation>
+    </message>
+    <message>
+        <source>Games</source>
+        <translation>Игры</translation>
+    </message>
+    <message>
+        <source>🔊Audio</source>
+        <translation>🔊Аудио</translation>
+    </message>
+    <message>
+        <source>Show Answer</source>
+        <translation>Показать ответ</translation>
+    </message>
+    <message>
+        <source>Again</source>
+        <translation>Снова</translation>
+    </message>
+    <message>
+        <source>Hard</source>
+        <translation>Сложно</translation>
+    </message>
+    <message>
+        <source>Good</source>
+        <translation>Хорошо</translation>
+    </message>
+    <message>
+        <source>Easy</source>
+        <translation>Легко</translation>
+    </message>
+    <message>
+        <source>Cards Due: 0</source>
+        <translation>К повторению: 0</translation>
+    </message>
+    <message>
+        <source>TextLabel</source>
+        <translation>Текст</translation>
+    </message>
+    <message>
+        <source>Word</source>
+        <translation>Слово</translation>
+    </message>
+    <message>
+        <source>Translation</source>
+        <translation>Перевод</translation>
+    </message>
+    <message>
+        <source>Add Card</source>
+        <translation>Добавить карточку</translation>
+    </message>
+    <message>
+        <source>Import List</source>
+        <translation>Импорт списка</translation>
+    </message>
+    <message>
+        <source>Import File</source>
+        <translation>Импорт файла</translation>
+    </message>
+    <message>
+        <source>Export File</source>
+        <translation>Экспорт файла</translation>
+    </message>
+    <message>
+        <source>Delete Selected</source>
+        <translation>Удалить выбранное</translation>
+    </message>
+    <message>
+        <source>Edit Selected</source>
+        <translation>Редактировать выбранное</translation>
+    </message>
+    <message>
+        <source>Attach Image</source>
+        <translation>Прикрепить изображение</translation>
+    </message>
+    <message>
+        <source>🧩Word Match</source>
+        <translation>🧩Сопоставление слов</translation>
+    </message>
+    <message>
+        <source>🧠Memory Write</source>
+        <translation>🧠Запись по памяти</translation>
+    </message>
+    <message>
+        <source>✍️Word Scramble</source>
+        <translation>✍️Собери слово</translation>
+    </message>
+    <message>
+        <source>🔥Streak: 0 days</source>
+        <translation>🔥Серия: 0 дней</translation>
+    </message>
+    <message>
+        <source>EN</source>
+        <translation>АНГ</translation>
+    </message>
+    <message>
+        <source>RU</source>
+        <translation>РУС</translation>
+    </message>
+    <message>
+        <source>🏆Level 1</source>
+        <translation>🏆Уровень 1</translation>
+    </message>
+    <message>
+        <source>Next Level: 0 / 10</source>
+        <translation>До следующего уровня: 0 / 10</translation>
+    </message>
+    <message>
+        <source>Название</source>
+        <translation>Название</translation>
+    </message>
+    <message>
+        <source>Жанр</source>
+        <translation>Жанр</translation>
+    </message>
+    <message>
+        <source>Год</source>
+        <translation>Год</translation>
+    </message>
+</context>
+</TS>
